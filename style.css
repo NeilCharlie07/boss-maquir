@@ -1,0 +1,101 @@
+/* ===========================
+   CUSTOM COLOR VARIABLES
+=========================== */
+:root {
+    --primary-60: #FDECEF;
+    --secondary-30: #fdf3f2;
+    --accent-10: #E63963;
+}
+
+/* ===========================
+   BACKGROUND UTILITIES
+=========================== */
+.bg-primary-60 {
+    background-color: var(--primary-60) !important;
+}
+
+.bg-secondary-30 {
+    background-color: var(--secondary-30) !important;
+}
+
+.bg-accent-10 {
+    background-color: var(--accent-10) !important;
+}
+.img-carousel {
+    max-height: 350px;     /* adjust mo as needed */
+    width: 100%;
+    object-fit: contain;   /* ❗ Hindi na siya puputol */
+    background-color: var(--primary-60) !important; /* optional para di pangit empty space */
+}
+.bday-font {
+    font-family: 'Pacifico', cursive;
+    font-size: 1.8rem;
+    color: #ff4da6; /* cute pink, change mo if needed */
+}
+
+
+/* ===========================
+   TEXT UTILITIES
+=========================== */
+.text-primary-60 {
+    color: var(--primary-60) !important;
+}
+
+.text-secondary-30 {
+    color: var(--secondary-30) !important;
+}
+
+.text-accent-10 {
+    color: var(--accent-10) !important;
+}
+
+/* ===========================
+   BORDER UTILITIES
+=========================== */
+.border-primary-60 {
+    border-color: var(--primary-60) !important;
+}
+
+.border-secondary-30 {
+    border-color: var(--secondary-30) !important;
+}
+
+.border-accent-10 {
+    border-color: var(--accent-10) !important;
+}
+
+/* ===========================
+   BUTTON STYLES
+=========================== */
+
+/* Accent Button (main CTA) */
+.btn-accent {
+    background-color: var(--accent-10);
+    color: #fff;
+    border: none;
+}
+.btn-accent:hover {
+    background-color: #c92854; /* darker accent */
+    color: #fff;
+}
+
+/* Secondary Button (soft pink) */
+.btn-secondary-30 {
+    background-color: var(--secondary-30);
+    color: #fff;
+    border: none;
+}
+.btn-secondary-30:hover {
+    background-color: #e3aab6;
+}
+
+/* Outline Accent */
+.btn-outline-accent {
+    border: 2px solid var(--accent-10);
+    color: var(--accent-10);
+    background: transparent;
+}
+.btn-outline-accent:hover {
+    background: var(--accent-10);
+    color: #fff;
+}
